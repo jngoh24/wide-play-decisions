@@ -1,0 +1,8 @@
+,value
+real_change,-0.006671017132673207
+p_value,0.004975124378109453
+seeds_below_zero,5.0
+n_perm,200.0
+n_passes,2172.0
+baseline_log_loss,0.40017509515855676
+with_tracking_log_loss,0.39350407802588355

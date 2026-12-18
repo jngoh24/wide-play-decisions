@@ -1,0 +1,44 @@
+/Users/julianngoh/Desktop/wide-play-decisions/decisions.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  pp["_row"] = np.arange(len(pp))
+/Users/julianngoh/Desktop/wide-play-decisions/decisions.py:92: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  pp["shot10"] = pp._row.isin(m._row)
+/Users/julianngoh/Desktop/wide-play-decisions/decisions.py:100: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  pp["prior_run"] = pp._row.map(j).fillna("none")
+/Users/julianngoh/Desktop/wide-play-decisions/decisions.py:104: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  pp["half_L"] = pp.match_id.map(halfL)
+saved cache/decisions.csv
+match 1874553: 176 decisions done
+match 1886347: 172 decisions done
+match 1899585: 219 decisions done
+match 1925299: 199 decisions done
+match 1927964: 144 decisions done
+match 1953632: 108 decisions done
+match 1959846: 184 decisions done
+match 1986691: 155 decisions done
+match 1996435: 211 decisions done
+match 1996436: 160 decisions done
+match 2006229: 149 decisions done
+match 2006363: 224 decisions done
+match 2007448: 164 decisions done
+match 2007721: 151 decisions done
+match 2010085: 178 decisions done
+match 2011166: 170 decisions done
+match 2013725: 148 decisions done
+match 2015213: 97 decisions done
+match 2016236: 154 decisions done
+match 2017461: 181 decisions done
+saved cache/decisions_tracking.csv
+decisions: 3344 | matches: 20
+                n  shot10  sc_shot
+action                            
+pass_att3    1657    16.1     14.9
+pass_to_box   565    27.4     26.7
+recycle       448     3.6      2.5
+lost_ball     418     4.8      4.1
+shot          189   100.0    100.0
+other          67     1.5      1.5
+
+by role: {'winger': 1390, 'fullback': 716, 'forward': 615, 'other': 493, 'wingback': 130}
+prior run: {'none': 2442, 'run_ahead_of_the_ball': 320, 'support': 132, 'behind': 111, 'overlap': 88, 'pulling_wide': 85}
+
+tracking: 99% of decisions have reception features; orientation ok 99%
