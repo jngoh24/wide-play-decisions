@@ -1,0 +1,76 @@
+review_id,my_note,label_wrong,good_idea,worked,opponent_error,second_phase,better_option,my_action
+1,"not really a cross, long through ball after LB cut inside from wing. Good idea as rw winger was open, pass looked incomplete with defender interceoting and bad clearance leading to pass combo and shot",y,y,n,y,,,through_ball
+2,"cross from top edge of box by rw, good decision as players in box, cross looks good put in dangerous area, goalie clears back out to player who then shoots",,y,n,,y,,cross
+3,"recycled ball backwards that leads to a passing sequence with no shot or cross as a result, nothing on, correct reset to keep ball moving, was a safe pass to make as possession was retained",,y,y,,,,recycle
+4,"relatively lateral pass to keep possession, rb was quickly being closed down and played closest player with most time, that player was also under pressure quickly after receiving but played through it which lead to a shot",,y,y,,y,,lateral
+5,"a lot of dribbling by player until getting cross from top edge of the box (not best angle) to teammate closesly marked by two defenders, ball gets cleeared. Should have played overlap initially or recycled",,n,n,,,"outside runner beside him, or recycle",cross
+6,recycled ball to keep possession with player on his back and surrounded by pressure  whiich ultimately led to good play and good shot opportunity,,y,y,,y,,recycle
+7,"recycled ball to keep possession, not under much pressure",,y,y,,,,recycle
+8,"ball recovery maybe from set peiece, rm assumnng right footed tried to play incisive pass into box instead of cross with left foot",,n,n,,,cross,forward_pass
+9,"lw isolated with fullback 1v1 takes the defender on as he should,  ultimately looks to get shot away which seems to end in bad shot unless it was deflected, possibly coudlve gotten cross or cut back off",y,n,,,,cross or cutback,shot
+10,"possibly off of set piece player receives ball top corner of box not under pressure then plays bad cross into box, had a player wide with better cross angle",,n,n,,,pass wide,cross
+11,overlapping rb received through ball drove to end line and cut it back across but ball ended up cleared by defender - not finding teammate for shot,,y,n,,,,cutback
+12,"player recieves ball on wing, drives toward goal and cuts in for either a shot or cross (cannot tell which) that gets cleared by defender",,n,n,,,underlap,other
+13,"recyled from set piece, player recieves ball and takes space towards wing, plays incisive forward pass to teammate which starts chain of attack, teammate turns and plays overlap winger who plays cutback cross to another teammate resulting in goal",,y,y,,y,,forward_pass
+14,"one-two: player recieves ball on wing, plays a backwards pass to open teammate for a give and go, then runs down the wing and receives the ball back, drives toward endline and plays cutback cross finding teammate who has a shot saved",,y,y,,y,,recycle
+15,"possibly off a set piece - recylced pass that leads to a chain of a few passes, finding player on opposite wing who crosses ball into box",,y,y,,y,,recycle
+16,"player recieves ball, faces up defender and is positive in their play, plays tricky, lateral pass to teammate who opens up and plays incisive through ball into box which is received and cutback across the goal, resulting in a goal - chain started by initial pass",,y,y,,y,,lateral
+17,"player receives ball on wing, plays positive incisive forward pass to teammate who receives beats man and turns, runs towards goal and has a shot/cross that ends up finding teammate and results in goal",,y,y,,y,,forward_pass
+18,"player receives ball on wing with no defender ahead of him, drives and plays ball across face of goal that seems to be missed by teammate. Player maybe couldve played the ball earlier, but teammate maybe just missed the ball and  was at fault, definitely should have been a goal based on situation",,y,n,,,play earlier,cross
+19,"player makes great run in behind (while already in box), received through ball and plays cutback cross reulting in clearance by defending team",,y,n,,,,cutback
+20,"player makes positive run toward endline (possibly offside), receives through ball and plays dangerous cutback cross but no teammates in box to receive so cleared by denfender",,y,n,,,,cutback
+21,"winger receives ball, faces up defender, then plays clever cross or pass into box, received by teammate who knocks it down to another teammate who then beats his man and has a shot - chain started by cross into box",,y,y,,y,,cross
+22,"player receives ball on wing and plays great through ball to overlapping teammate who receives ball, recylces and starts a good pass combination that seems to lead to a chnace to break into box - play cut, outcome unseen",,y,y,,,,through_ball
+23,"player receives ball on wing with time facing forward, starts to get pressed, decides to recycle ball to teammate who plays ill advised ball into box to noone - out for goal kick",,y,y,,,,recycle
+24,"cross into player who was already past front post, player decides to try and flick into dangerous area, ball is cleared the recovered by teammate who picks ball up drives toward box and loses ball",,y,n,,,,forward_pass
+25,"player makes good run and recieves ball down wing with time and space to receive turn and run towards goal/endline, player takes a while to make decision, tries to play ross to concoming player but ball is cleared",,n,y,,,"right idea, too slow",cross
+26,"player recieves incisve pass top endge of box, receives turns and drives toward endline, gets a great cutback cross off that seems to be poorly delat with by teammate - cant tell if teammate touched the ball",,y,y,,,,cutback
+27,"player receives ball into space, takes ball and drives into box ultimately getting a shot off",y,y,y,,,,shot
+28,"player receives and is able to turn defender, drive into box toward endline to get cross off but is blocked for corner kick it seems",,y,n,,,,cross
+29,recycled initial pass that then is played back to player who plays clever first time flicked through ball to player who gets shot off,,y,y,,y,,recycle
+30,receives ball on wing under pressure plays recylced pass to keep possession,,y,y,,,,recycle
+31,"receives ball in box running toward endline, plays first time cross that is easily gathered by keeper",,y,n,,,,cross
+32,"received through ball down the wing in on goal, cuts back on defender and trie to play ball across that isnt connect - clear chance, should have shot",,n,n,,,shoot,cross
+33,"receives ball and drives toward endline, gets a cutback off into dangerous area but is cleared by defender",,y,n,,,,cutback
+34,"drives with ball toward endline, is patient and finds good cutback but teammate is unable to get shot off - promising chance no outcome",,y,y,,,,cutback
+35,"receives through ball down wing, positively drives and beats man to get cross off, but defender recovers to block for corner kick",,y,n,,,,cross
+36,"receives ball and turns to face forward, plays through ball down line for teammate who drives into box and wins a corner",,y,y,,,,through_ball
+37,receives ball on wing and dribbles toward goal but never makes decisive decision - too much dribbling resulting in nothing,y,n,,,,played underlap or shot after cutting in,dribble
+38,receives ball on wing and recycles to keep possession,,y,y,,,,recycle
+39,"makes good run and recieves ball into box running toward endline, cross gets blocked - shouldve picked a better final option",,n,n,,,cutback,cross
+40,receives ball on wing and recycles to keep possession,,y,y,,,,recycle
+41,receives ball and dribbles ultimately recyle to keep possession - couldve played through ball down line to create crossing chance,,n,y,,,through_ball,recycle
+42,"receives ball under high pressure from 3 players, able to turn and drive at defense to cutback into dangerous area that is cleared by defense",,y,n,,,,cutback
+43,lateral pass out wide that results in passes to keep posession,,y,y,,,,lateral
+44,through ball that was cut out by defense,,y,n,,,,through_ball
+45,wins ball and recylce pass to keep poessession,,y,y,,,,recycle
+46,,,,,,,,
+47,,,,,,,,
+48,,,,,,,,
+49,,,,,,,,
+50,,,,,,,,
+51,,,,,,,,
+52,,,,,,,,
+53,,,,,,,,
+54,,,,,,,,
+55,,,,,,,,
+56,,,,,,,,
+57,,,,,,,,
+58,,,,,,,,
+59,,,,,,,,
+60,,,,,,,,
+61,,,,,,,,
+62,,,,,,,,
+63,,,,,,,,
+64,,,,,,,,
+65,,,,,,,,
+66,,,,,,,,
+67,,,,,,,,
+68,,,,,,,,
+69,,,,,,,,
+70,,,,,,,,
+71,,,,,,,,
+72,,,,,,,,
+73,,,,,,,,
+74,,,,,,,,
+75,,,,,,,,
