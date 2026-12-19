@@ -17,7 +17,7 @@ The decision rules were written into the code before I saw results: a feature se
 
 ## Findings
 
-**1. Where and what explain shots. Nothing else does.** Location plus action (box pass, other forward pass, recycle, lost ball) scores a log loss of 0.383 against 0.420 for the base rate. SkillCorner's pressure, space and difficulty labels added nothing (+0.004, 95% interval -0.001 to +0.010). Neither did my tracking measures (nearest defender, defenders in the box, goal-side defenders), nor any of ten pre-specified robustness variants, including boosted trees.
+**1. Where and what help a little. Nothing else does.** Location plus action (box pass, other forward pass, recycle, lost ball) scores a log loss of 0.383 against 0.420 for the base rate. SkillCorner's pressure, space and difficulty labels added nothing (+0.004, 95% interval -0.001 to +0.010). Neither did my tracking measures (nearest defender, defenders in the box, goal-side defenders), nor any of ten pre-specified robustness variants, including boosted trees.
 
 **2. A blind review shows why (Table 1).** I took the 25 shots the model thought least likely, the 25 box passes it thought most likely to lead to a shot (none did), and 25 typical plays. I watched 45 of them on the tracking and wrote my read of each before opening the key.
 
@@ -59,7 +59,7 @@ git clone https://github.com/SkillCorner/opendata.git opendata
 python run_all.py --root opendata
 ```
 
-The first run takes about 30 minutes, mostly parsing tracking once. Add `--quick` to use 20 placebo shuffles instead of 200. Output files land in `results/`. If the tracking files are still LFS placeholders, `run_all.py` says so and runs the event-only steps.
+The first run takes a few minutes. Add `--quick` to use 20 placebo shuffles instead of 200. Output files land in `results/`. If the tracking files are still LFS placeholders, `run_all.py` says so and runs the event-only steps.
 
 - `decisions.py`: the decision table. `ingest.py`: loaders.
 - `model.py`, `model_check.py`: shot models and robustness variants.
